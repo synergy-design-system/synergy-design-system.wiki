@@ -14,14 +14,14 @@
 
 # Foundation elements
 ## All elements which are commonly useful in every context
-|Component:|syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-file-chooser|syn-slider|syn-badge|syn-link|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|
-|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|
+|Component:|syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-file-chooser|syn-slider|syn-badge|syn-link|syn-dialog|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|:four:|
+|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|:four:|
 
 # Layout elements
 ## Elements which define the layout for web applications  and provide basic framing elements
-Component:|syn-application-template|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer|syn-drawer-navigation|syn-card
+Component:|syn-application-template|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer|syn-drawer-navigation|syn-card|
 |--|--|--|--|--|--|--|--|--|
 |Design|:two:|:two:|:two:|:two:|:two:|:two:|:two:|:four:|
 |Development|:two:|:two:|:two:|:two:|:two:|:two:|:two:|:four:|
