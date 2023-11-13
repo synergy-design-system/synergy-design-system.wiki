@@ -5,14 +5,17 @@
 |Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:construction:|:white_check_mark:|:one:|
 |Development|:white_check_mark:|:white_check_mark:|:white_check_mark:|:one:|:one:|:one:|:one:|
 
+# Frame elements
+||syn-card|
+
 # Common elements
 ## All elements which are commonly useful in every context
-||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-file-chooser|syn-slider|syn-link|syn-status-line|syn-status-text|syn-value-display
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:three:|:three:|:question:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:two:|:two:|:two:|:four:|:four:|:question:|:question:|:question:|:question:|
-|Development|:construction:|:three:|:three:|:question:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:two:|:two:|:two:|:four:|:four:|:question:|:question:|:question:|:question:|
+||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-footer|syn-file-chooser|syn-slider|syn-badge|syn-link|syn-status-line|syn-status-text|syn-value-display
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:question:|:question:|:question:|:question:|
+|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:question:|:question:|:question:|:question:|
 
-# Template elements
+# Layout elements
 ## Non visual elements which provide layouts for whole applications and web-sites
 
 # Timeline
