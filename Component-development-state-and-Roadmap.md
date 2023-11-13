@@ -11,13 +11,13 @@
 # Common elements
 ## All elements which are commonly useful in every context
 ||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-footer|syn-file-chooser|syn-slider|syn-badge|syn-link|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|
-|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|:four:|
+|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|:four:|
 
 # Layout elements
-## Non visual elements which provide layouts for whole applications and web-sites
-syn-two-colum-layout|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer
+## Elements which define the layout and basic framing elements for web applications 
+syn-application-template|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer|syn-card
 
 # Timeline
 The timeline is a rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
