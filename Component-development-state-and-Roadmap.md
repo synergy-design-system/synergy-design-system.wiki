@@ -6,17 +6,18 @@
 |Development|:white_check_mark:|:white_check_mark:|:white_check_mark:|:one:|:one:|:one:|:one:|
 
 # Frame elements
-||syn-card|
+||syn-card|syn-header|
 
 # Common elements
 ## All elements which are commonly useful in every context
-||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-footer|syn-file-chooser|syn-slider|syn-badge|syn-link|syn-status-line|syn-status-text|syn-value-display
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:question:|:question:|:question:|:question:|
-|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:question:|:question:|:question:|:question:|
+||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-footer|syn-file-chooser|syn-slider|syn-badge|syn-link|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Design|:white_check_mark:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|
+|Development|:construction:|:three:|:three:|:two:|:three:|:three:|:three:|:three:|:three:|:three:|:three:|:four:|:three:|:two:|:two:|:two:|:four:|:four:|:four:|:five:|
 
 # Layout elements
 ## Non visual elements which provide layouts for whole applications and web-sites
+syn-two-colum-layout|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer
 
 # Timeline
 The timeline is a rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
