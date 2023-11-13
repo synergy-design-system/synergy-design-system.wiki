@@ -5,9 +5,6 @@
 |Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:construction:|:white_check_mark:|:one:|
 |Development|:white_check_mark:|:white_check_mark:|:white_check_mark:|:one:|:one:|:one:|:one:|
 
-# Frame elements
-||syn-card|syn-header|
-
 # Common elements
 ## All elements which are commonly useful in every context
 ||syn-icon|syn-alert|syn-tag|syn-breadcrumb|syn-details|syn-drawer|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-header|syn-navigation|syn-footer|syn-file-chooser|syn-slider|syn-badge|syn-link|
