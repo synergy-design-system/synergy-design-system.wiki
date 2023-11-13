@@ -27,7 +27,7 @@ Component:|syn-application-template|syn-header|syn-footer|syn-navigation|syn-bre
 |Development|:two:|:two:|:two:|:two:|:two:|:two:|:two:|:four:|
 
 # Timeline
-The timeline is a rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
+Rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
 
 |Prio|:one:|:two:|:three:|:four:|
 |--|--|--|--|--|
