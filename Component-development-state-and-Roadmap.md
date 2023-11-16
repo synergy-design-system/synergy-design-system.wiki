@@ -11,7 +11,7 @@
 |Component:|syn-input|syn-button|syn-text-area|syn-radio<br>syn-radio-group|syn-switch|syn-checkbox|syn-select|
 |--|--|--|--|--|--|--|--|
 |Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|:white_check_mark:|🏗|
-|Development|🏗|🏗|🏗|:one:|:one:|:one:|:one:|
+|Development|:white_check_mark:|:white_check_mark:|🏗|:one:|:one:|:one:|:one:|
 
 ## All components which are commonly useful in every context
 |Component:|syn-icon|syn-alert|syn-tag|syn-details|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-file-chooser|syn-slider|syn-badge|syn-link|syn-dialog|
