@@ -30,4 +30,4 @@ A rough estimation when to expect a release of certain components. As releases a
 
 |Prio|:one:|:two:|:three:|:four:|
 |--|--|--|--|--|
-|Availability|12/23|2/24|3/24|6/24|
+|Availability (MM/YY)|12/23|02/24|03/24|06/24|
