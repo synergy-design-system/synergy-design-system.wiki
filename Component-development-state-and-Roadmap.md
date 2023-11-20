@@ -10,7 +10,7 @@
 ## All components which are necessary for forms
 |Component:|syn-input|syn-button|syn-text-area|syn-radio<br>syn-radio-group|syn-switch|syn-checkbox|syn-select|
 |--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|:white_check_mark:|🏗|
+|Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|
 |Development|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|:one:|🏗|:one:|
 
 ## All components which are commonly useful in every context
