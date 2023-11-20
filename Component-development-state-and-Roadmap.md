@@ -8,22 +8,25 @@
 # Components
 
 ## All components which are necessary for forms
-|Component:|syn-input|syn-button|syn-text-area|syn-radio<br>syn-radio-group|syn-switch|syn-checkbox|syn-select|
-|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|
-|Development|:white_check_mark:|:white_check_mark:|:white_check_mark:|🏗|:one:|🏗|:one:|
+| Component: | syn-button | syn-checkbox | syn-input | syn-radio<br>syn-radio-group | syn-select | syn-switch | syn-text-area |
+|---|---|---|---|---|---|---|---|
+| Design | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | 🏗 | :white_check_mark: | :white_check_mark: |
+| Development | :white_check_mark: | 🏗 | :white_check_mark: | 🏗 | :one: | :one: | :white_check_mark: |
 
 ## All components which are commonly useful in every context
-|Component:|syn-icon|syn-alert|syn-tag|syn-details|syn-dropdown|syn-progress-bar|syn-progress-ring|syn-spinner|syn-tab|syn-combo-box|syn-tooltip|syn-file-chooser|syn-slider|syn-badge|syn-link|syn-dialog|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|Design|:white_check_mark:|:three:|🏗|:three:|:two:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|:four:|
-|Development|🏗|:three:|:one:|:three:|:two:|:three:|:three:|:three:|:three:|:four:|:three:|:four:|:four:|:four:|:five:|:four:|
+| Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Design | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | 🏗 | :three: |
+| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | 🏗 | :five: | :three: | :three: | :four: | :three: | :three: | :one: | :three: |
+
 
 ## Components which define the layout for web applications  and provide basic framing elements
-Component:|syn-application-template|syn-header|syn-footer|syn-navigation|syn-breadcrumb|syn-drawer|syn-sidebar-navigation|syn-card|
-|--|--|--|--|--|--|--|--|--|
-|Design|:two:|:two:|:two:|:two:|:two:|:two:|:two:|:four:|
-|Development|:two:|:two:|:two:|:two:|:two:|:two:|:two:|:four:|
+| Component: | syn-application-template | syn-card | syn-drawer | syn-footer | syn-header | syn-navigation | syn-sidebar-navigation |
+|---|---|---|---|---|---|---|---|
+| Design | :two: | :four: | :two: | :two: | :two: | :two: | :two: |
+| Development | :two: | :four: | :two: | :two: | :two: | :two: | :two: |
+
+
 
 # Timeline
 A rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
