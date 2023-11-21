@@ -14,10 +14,11 @@
 | Development | :white_check_mark: | **🏗** | :white_check_mark: | :one: | **🏗** | :one: | :one: | :white_check_mark: |
 
 ## All components which are commonly useful in every context
-| Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Design | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | 🏗 | :three: |
-| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | 🏗 | :five: | :three: | :three: | :four: | :three: | :three: | :one: | :three: |
+| Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-icon-button | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Design | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | 🏗 | :five: | :three: | :three: | :four: | :three: | :three: | 🏗 | :three: |
+| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | 🏗 | :one: | :five: | :three: | :three: | :four: | :three: | :three: | :one: | :three: |
+
 
 
 
