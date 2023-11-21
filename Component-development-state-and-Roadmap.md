@@ -8,16 +8,16 @@
 # Components
 
 ## All components which are necessary for forms
-| Component: | syn-button | syn-checkbox | syn-input | syn-radio<br>syn-radio-group | syn-select | syn-switch | syn-text-area |
-|---|---|---|---|---|---|---|---|
-| Design | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **🏗** | :white_check_mark: | :white_check_mark: |
-| Development | :white_check_mark: | **🏗** | :white_check_mark: | **🏗** | :one: | :one: | :white_check_mark: |
+| Component: | syn-button | syn-checkbox | syn-input | syn-number-input | syn-radio<br>syn-radio-group | syn-select | syn-switch | syn-text-area |
+|---|---|---|---|---|---|---|---|---|
+| Design | :white_check_mark: | :white_check_mark: | :white_check_mark: | **🏗** | :white_check_mark: | **🏗** | :white_check_mark: | :white_check_mark: |
+| Development | :white_check_mark: | **🏗** | :white_check_mark: | :one: | **🏗** | :one: | :one: | :white_check_mark: |
 
 ## All components which are commonly useful in every context
-| Component:  | syn-button         | syn-checkbox       | syn-input          | syn-number-input | syn-radio<br>syn-radio-group | syn-select | syn-switch         | syn-text-area      |
-|-------------|--------------------|--------------------|--------------------|------------------|------------------------------|------------|--------------------|--------------------|
-| Design      | :white_check_mark: | :white_check_mark: | :white_check_mark: | **🏗**           | :white_check_mark:           | **🏗**     | :white_check_mark: | :white_check_mark: |
-| Development | :white_check_mark: | **🏗**             | :white_check_mark: | :one:            | **🏗**                       | :one:      | :one:              | :white_check_mark: |
+| Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Design | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | 🏗 | :three: |
+| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | 🏗 | :five: | :three: | :three: | :four: | :three: | :three: | :one: | :three: |
 
 
 
