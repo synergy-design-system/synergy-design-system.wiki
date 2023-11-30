@@ -11,7 +11,7 @@
 | Component: | syn-button | syn-checkbox | syn-input | syn-number-input | syn-radio<br>syn-radio-group | syn-select | syn-switch | syn-text-area |
 |---|---|---|---|---|---|---|---|---|
 | Design | :white_check_mark: | :white_check_mark: | :white_check_mark: | **🏗** | :white_check_mark: | **🏗** | :white_check_mark: | :white_check_mark: |
-| Development | :white_check_mark: | :white_check_mark: | :white_check_mark: | :one: | **🏗** | :one: |**🏗**| :white_check_mark: |
+| Development | :white_check_mark: | :white_check_mark: | :white_check_mark: | :one: | :white_check_mark: | :one: |**🏗**| :white_check_mark: |
 
 
 ## Common components which are useful in every context
