@@ -18,7 +18,7 @@
 | Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-icon-button | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Design| :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | :white_check_mark: | :three: |
-| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: |  :white_check_mark: | **🏗** | :five: | :three: | :three: | :four: | :three: | :three: | :one: | :three: |
+| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: |  :white_check_mark: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | :white_check_mark: | :three: |
 
 
 ## Components which define the layout for web applications  and provide basic framing elements
@@ -33,5 +33,5 @@
 A rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
 
 |Prio|:one:|:two:|:three:|:four:|:five:|
-|--|--|--|--|--|
+|--|--|--|--|--|--|
 |Availability (MM/YY)|12/23|02/24|03/24|05/24|06/24|
