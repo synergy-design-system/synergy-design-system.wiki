@@ -1,9 +1,27 @@
-# Legend
+# Roadmap
+Suggests how we prioritize components on our roadmap. As releases appear directly after each elemente is completed, elements appear during the development times.
+
+```mermaid
+gantt
+    title Synergy Roadmap
+    dateFormat YYYY-MM
+    section Input 1
+        Input (prio 1) :2023-11, 3M
+    section Shell
+        Application shell :2024-02, 1M
+    section Stucture
+        Structure :2024-03, 1M
+    section Info
+        Infornation :2024-04, 1M
+    section Input 2
+        Input (prio 2) :2024-04, 2M
+```
+
+# Component states
+## Legend
 |✅|🏗|⌛|
 |--|--|--|
 |done|in progress|todo|
-
-# Component states
 
 ## Input components (prio 1)
 | component |design<br>status |development<br>status |
@@ -60,22 +78,3 @@ Components which define the layout for web applications  and provide basic frami
 | syn-drawer | ⌛ | ⌛ |
 | syn-sidebar-navigation | ⌛ | ⌛ |
 | syn-topbar-navigation | ⌛ | ⌛ |
-
-# Timeline
-Suggests how we prioritize components on our roadmap. As releases appear directly after each elemente is completed, elements appear during the development times.
-
-```mermaid
-gantt
-    title Synergy Roadmap
-    dateFormat YYYY-MM
-    section Input 1
-        Input (prio 1) :2023-11, 3M
-    section Shell
-        Application shell :2024-02, 1M
-    section Stucture
-        Structure :2024-03, 1M
-    section Info
-        Infornation :2024-04, 1M
-    section Input 2
-        Input (prio 2) :2024-04, 2M
-```
