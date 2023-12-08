@@ -6,7 +6,7 @@ gantt
     title Synergy Roadmap
     dateFormat YYYY-MM
     section Input 1
-        Input (prio 1) :2023-11, 3M
+        Input (prio 1) :2023-12, 2M
     section Shell
         Application shell :2024-02, 1M
     section Stucture
