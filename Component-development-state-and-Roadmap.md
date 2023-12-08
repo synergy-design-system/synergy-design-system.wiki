@@ -1,37 +1,83 @@
 ## Legend
 |Icon|Meaning|
 |--|--|
-|:white_check_mark:| done |
-|🏗| in  work |
-|:one:, :two:, ... | Priority from :one:=highest |
+| ✅ | done |
+| 🏗 | in  work |
+| ⌛ | todo |
 
 # Components
 
-## Input components needed in forms
-| Component: | syn-button | syn-checkbox | syn-input | syn-number-input | syn-radio<br>syn-radio-group | syn-select | syn-switch | syn-text-area |
-|---|---|---|---|---|---|---|---|---|
-| Design | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | **🏗** | :white_check_mark: | :white_check_mark: |
-| Development | :white_check_mark: | :white_check_mark: | :white_check_mark: | :one: | :white_check_mark: | :one: |:white_check_mark:| :white_check_mark: |
+## Input components (prio 1)
+| component |design<br>status |development<br>status |
+| -- | :--: | :--: |
+| syn-button | ✅ | ✅ |
+| syn-input | ✅ | ✅ |
+| syn-number-input | ✅ | ⌛ |
+| syn-radio<br>syn-radio-group | ✅ | ✅ |
+| syn-select | 🏗 | ⌛ |
+| syn-switch | ✅ | ✅ |
+| syn-text-area |  ✅ | ✅ |
+| syn-tag |  ✅ | 🏗 |
+| syn-icon |  ✅ | ✅ |
+| syn-icon-button |  ✅ | 🏗 |
 
+## Input components (prio 2)
 
-## Common components which are useful in every context
-| Component: | syn-alert | syn-breadcrumb | syn-badge | syn-combo-box | syn-details | syn-dialog | syn-dropdown | syn-file-chooser | syn-icon | syn-icon-button | syn-link | syn-progress-bar | syn-progress-ring | syn-slider | syn-spinner | syn-tab | syn-tag | syn-tooltip |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Design| :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: | :white_check_mark: | :white_check_mark: | :five: | :three: | :three: | :four: | :three: | :three: | :white_check_mark: | :three: |
-| Development | :three: | :two: | :four: | :four: | :three: | :four: | :two: | :four: |  :white_check_mark: |  **🏗**  | :five: | :three: | :three: | :four: | :three: | :three: |  **🏗**  | :three: |
+| component |design<br>status |development<br>status |
+| -- | :--: | :--: |
+| syn-auto-suggest | ⌛ | ⌛ |
+| syn-slider | ⌛ | ⌛ |
+| syn-link | ⌛ | ⌛ |
+| syn-file-chooser | ⌛ | ⌛ |
 
+## Structural components
 
-## Components which define the layout for web applications  and provide basic framing elements
-| Component: | syn-application-template | syn-card | syn-drawer | syn-footer | syn-header | syn-navigation | syn-sidebar-navigation |
-|---|---|---|---|---|---|---|---|
-| Design | :two: | :four: | :two: | :two: | :two: | :two: | :two: |
-| Development | :two: | :four: | :two: | :two: | :two: | :two: | :two: |
+| component |design<br>status |development<br>status |
+| -- | :--: | :--: |
+| syn-breadcrumb | ⌛ | ⌛ |
+| syn-details | ⌛ | ⌛ |
+| syn-dialog | ⌛ | ⌛ |
+| syn-file-chooser | ⌛ | ⌛ |
+| syn-card | ⌛ | ⌛ |
 
+## Info components
 
+| component |design<br>status |development<br>status |
+| -- | :--: | :--: |
+| syn-spinner | ⌛ | ⌛ |
+| syn-tooltip | ⌛ | ⌛ |
+| syn-progress-bar | ⌛ | ⌛ |
+| syn-progress-ring | ⌛ | ⌛ |
+| syn-alert | ⌛ | ⌛ |
+| syn-tooltip | ⌛ | ⌛ |
+| syn-badge | ⌛ | ⌛ |
+
+## Shell components
+Components which define the layout for web applications  and provide basic framing elements
+
+| component |design<br>status |development<br>status |
+| -- | :--: | :--: |
+| syn-header | ⌛ | ⌛ |
+| syn-footer | ⌛ | ⌛ |
+| syn-drawer | ⌛ | ⌛ |
+| syn-sidebar-navigation | ⌛ | ⌛ |
+| syn-topbar-navigation | ⌛ | ⌛ |
 
 # Timeline
 A rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
 
-|Prio|:one:|:two:|:three:|:four:|:five:|
-|--|--|--|--|--|--|
-|Availability (MM/YY)|12/23|02/24|03/24|05/24|06/24|
+```mermaid
+gantt
+    title Synergy Roadmap
+    dateFormat YYYY-MM
+    section Input 1
+        Input (prio 1) :2023-11, 3M
+    section Shell
+        Application shell :2024-02, 1M
+    section Stucture
+        Structure :2024-03, 1M
+    section Info
+        Infornation :2024-04, 1M
+    section Input 2
+        Input (prio 2) :2024-04, 2M
+```
