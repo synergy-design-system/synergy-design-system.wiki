@@ -5,15 +5,15 @@ Suggests how we prioritize components on our roadmap. As releases appear directl
 gantt
     title Synergy Roadmap
     dateFormat YYYY-MM
-    section Input 1
+    section Milestone 1
         Input (prio 1) :2023-12, 2M
-    section Shell
+    section Milestone 2
         Application shell :2024-02, 1M
-    section Stucture
+    section Milestone 3
         Structure :2024-03, 1M
-    section Info
+    section Milestone 4
         Infornation :2024-04, 1M
-    section Input 2
+    section Milestone 5
         Input (prio 2) :2024-05, 2M
 ```
 
