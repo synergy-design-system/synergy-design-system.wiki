@@ -14,7 +14,7 @@ gantt
     section Info
         Infornation :2024-04, 1M
     section Input 2
-        Input (prio 2) :2024-04, 2M
+        Input (prio 2) :2024-05, 2M
 ```
 
 # Component states
