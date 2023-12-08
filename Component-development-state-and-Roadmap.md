@@ -1,11 +1,9 @@
-## Legend
-|Icon|Meaning|
-|--|--|
-| ✅ | done |
-| 🏗 | in  work |
-| ⌛ | todo |
+# Legend
+|✅|🏗|⌛|
+|--|--|--|
+|done|in progress|todo|
 
-# Components
+# Component states
 
 ## Input components (prio 1)
 | component |design<br>status |development<br>status |
@@ -64,7 +62,7 @@ Components which define the layout for web applications  and provide basic frami
 | syn-topbar-navigation | ⌛ | ⌛ |
 
 # Timeline
-A rough estimation when to expect a release of certain components. As releases appear after each elemente is completed, elements may appear before the end-dates are reached.
+Suggests how we prioritize components on our roadmap. As releases appear directly after each elemente is completed, elements appear during the development times.
 
 ```mermaid
 gantt
