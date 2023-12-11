@@ -8,7 +8,7 @@ gantt
     section Milestone 1
         Input (prio 1) :2023-12, 2M
     section Milestone 2
-        Application shell :2024-01-15, 1M
+        Application shell :2024-02, 1M
     section Milestone 3
         Structure :2024-03, 1M
     section Milestone 4
