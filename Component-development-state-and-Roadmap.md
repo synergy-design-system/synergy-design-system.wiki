@@ -1,20 +1,20 @@
 # Roadmap
-Suggests how we prioritize components on our roadmap. As releases appear directly after each elemente is completed, elements appear during the development times.
+Suggests how we prioritize components on our roadmap. As npm releases appear directly after each elemente is completed, elements are published during the development times.
 
 ```mermaid
 gantt
     title Synergy Roadmap
-    dateFormat YYYY-MM
+    dateFormat YYYY-MM-DD
     section Milestone 1
         Input (prio 1) :2023-12, 2M
     section Milestone 2
-        Application shell :2024-02, 1M
+        Application shell :2024-01-15, 45d
     section Milestone 3
-        Structure :2024-03, 1M
+        Structure :2024-02-15, 45d
     section Milestone 4
-        Infornation :2024-04, 1M
+        Information :2024-03-15, 45d
     section Milestone 5
-        Input (prio 2) :2024-05, 2M
+        Input (prio 2) :2024-04-15, 2M
 ```
 
 # Component states
