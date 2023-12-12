@@ -1,5 +1,5 @@
 # Roadmap
-Suggests how we prioritize components on our roadmap. As npm releases appear directly after each elemente is completed, elements are published during the development times.
+Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
 
 ```mermaid
 gantt
