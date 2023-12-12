@@ -18,7 +18,7 @@ gantt
 ```
 
 # Component states
-## Legend
+
 |✅|🏗|⌛|
 |--|--|--|
 |done|in progress|todo|
