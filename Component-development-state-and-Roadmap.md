@@ -10,9 +10,9 @@ gantt
     section Milestone 2
         Application shell :2024-01-15, 45d
     section Milestone 3
-        Structure :2024-02-15, 45d
+        Information :2024-02-15, 45d
     section Milestone 4
-        Information :2024-03-15, 45d
+        Structure :2024-03-15, 45d
     section Milestone 5
         Input (prio 2) :2024-04-15, 2M
 ```
