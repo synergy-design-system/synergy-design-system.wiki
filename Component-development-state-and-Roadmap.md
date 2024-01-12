@@ -34,7 +34,7 @@ gantt
 | syn-select | 🏗 | ⌛ |
 | syn-switch | ✅ | ✅ |
 | syn-text-area |  ✅ | ✅ |
-| syn-tag |  ✅ | 🏗 |
+| syn-tag |  ✅ | ✅ |
 | syn-icon |  ✅ | ✅ |
 | syn-icon-button |  ✅ | ✅ |
 
