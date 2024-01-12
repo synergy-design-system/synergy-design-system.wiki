@@ -36,7 +36,7 @@ gantt
 | syn-text-area |  ✅ | ✅ |
 | syn-tag |  ✅ | 🏗 |
 | syn-icon |  ✅ | ✅ |
-| syn-icon-button |  ✅ | 🏗 |
+| syn-icon-button |  ✅ | ✅ |
 
 ## Input components (prio 2)
 
