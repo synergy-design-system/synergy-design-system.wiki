@@ -31,7 +31,7 @@ gantt
 | syn-checkbox | ✅ | ✅ |
 | syn-number-input | ✅ | ⌛ |
 | syn-radio<br>syn-radio-group | ✅ | ✅ |
-| syn-select | 🏗 | ⌛ |
+| syn-select | 🏗 | 🏗 |
 | syn-switch | ✅ | ✅ |
 | syn-text-area |  ✅ | ✅ |
 | syn-tag |  ✅ | ✅ |
