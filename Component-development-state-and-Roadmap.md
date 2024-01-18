@@ -29,12 +29,13 @@ gantt
 | syn-button | ✅ | ✅ |
 | syn-input | ✅ | ✅ |
 | syn-checkbox | ✅ | ✅ |
-| syn-number-input | ✅ | 🏗 |
+| syn-number-input | 🏗 | 🏗 |
 | syn-radio<br>syn-radio-group | ✅ | ✅ |
 | syn-select | 🏗 | 🏗 |
 | syn-switch | ✅ | ✅ |
 | syn-text-area |  ✅ | ✅ |
 | syn-tag |  ✅ | ✅ |
+| syn-divider | 🏗 | 🏗 |
 | syn-icon |  ✅ | ✅ |
 | syn-icon-button |  ✅ | ✅ |
 
