@@ -55,7 +55,6 @@ gantt
 | syn-breadcrumb | ⌛ | ⌛ |
 | syn-details | ⌛ | ⌛ |
 | syn-dialog | ⌛ | ⌛ |
-| syn-file-chooser | ⌛ | ⌛ |
 | syn-card | ⌛ | ⌛ |
 
 ## Info components
