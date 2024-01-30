@@ -27,55 +27,55 @@ gantt
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-button | ✅ | ✅ |
-| syn-input | ✅ | ✅ |
 | syn-checkbox | ✅ | ✅ |
+| syn-icon-button |  ✅ | ✅ |
+| syn-input | ✅ | ✅ |
 | syn-number-input | 🏗 | 🏗 |
 | syn-radio<br>syn-radio-group | ✅ | ✅ |
-| syn-select | 🏗 | 🏗 |
+| syn-select | ✅ | ✅ |
 | syn-switch | ✅ | ✅ |
-| syn-text-area |  ✅ | ✅ |
 | syn-tag |  ✅ | ✅ |
-| syn-divider | ✅ | ✅ |
-| syn-icon |  ✅ | ✅ |
-| syn-icon-button |  ✅ | ✅ |
+| syn-text-area |  ✅ | ✅ |
 
 ## Input components (prio 2)
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-auto-suggest | ⌛ | ⌛ |
-| syn-slider | ⌛ | ⌛ |
-| syn-link | ⌛ | ⌛ |
 | syn-file-chooser | ⌛ | ⌛ |
+| syn-link | ⌛ | ⌛ |
+| syn-slider | ⌛ | ⌛ |
+
 
 ## Structural components
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-breadcrumb | ⌛ | ⌛ |
+| syn-card | ⌛ | ⌛ |
 | syn-details | ⌛ | ⌛ |
 | syn-dialog | ⌛ | ⌛ |
-| syn-card | ⌛ | ⌛ |
+| syn-divider | ✅ | ✅ |
 
 ## Info components
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-spinner | ⌛ | ⌛ |
-| syn-tooltip | ⌛ | ⌛ |
+| syn-alert | ⌛ | ⌛ |
+| syn-badge | ⌛ | ⌛ |
+| syn-icon |  ✅ | ✅ |
 | syn-progress-bar | ⌛ | ⌛ |
 | syn-progress-ring | ⌛ | ⌛ |
-| syn-alert | ⌛ | ⌛ |
+| syn-spinner | ⌛ | ⌛ |
 | syn-tooltip | ⌛ | ⌛ |
-| syn-badge | ⌛ | ⌛ |
 
 ## Shell components
 Components which define the layout for web applications  and provide basic framing elements
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-header | ⌛ | ⌛ |
-| syn-footer | ⌛ | ⌛ |
 | syn-drawer | ⌛ | ⌛ |
+| syn-footer | ⌛ | ⌛ |
+| syn-header | 🏗 | ⌛ |
 | syn-sidebar-navigation | 🏗 | ⌛ |
 | syn-topbar-navigation | 🏗 | ⌛ |
