@@ -30,7 +30,7 @@ gantt
 | syn-checkbox | ✅ | ✅ |
 | syn-icon-button |  ✅ | ✅ |
 | syn-input | ✅ | ✅ |
-| syn-number-input | 🏗 | 🏗 |
+| syn-number-input | ✅ | ✅ |
 | syn-radio<br>syn-radio-group | ✅ | ✅ |
 | syn-select | ✅ | ✅ |
 | syn-switch | ✅ | ✅ |
