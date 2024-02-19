@@ -75,7 +75,7 @@ Components which define the layout for web applications  and provide basic frami
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-drawer | 🏗 | 🏗 |
-| syn-header | 🏗 | ⌛ |
+| syn-header | 🏗 | 🏗 |
 | syn-nav-item | 🏗 | ⌛ |
 | syn-sidebar-navigation | 🏗 | ⌛ |
 | syn-topbar-navigation | 🏗 | ⌛ |
