@@ -79,3 +79,7 @@ Components which define the layout for web applications  and provide basic frami
 | syn-nav-item | 🏗 | ⌛ |
 | syn-sidebar-navigation | 🏗 | ⌛ |
 | syn-topbar-navigation | 🏗 | ⌛ |
+
+Non-component topics considered in this milestone:
+- Typography (#269)
+- Styles for bootstrapping an application ()
