@@ -71,6 +71,9 @@ gantt
 | syn-spinner | ⌛ | ⌛ |
 | syn-tooltip | ⌛ | ⌛ |
 
+Non-component topics considered in this milestone:
+- Styles for bootstrapping an application ()
+
 ## Shell components
 Components which define the layout for web applications  and provide basic framing elements
 
@@ -78,10 +81,10 @@ Components which define the layout for web applications  and provide basic frami
 | -- | :--: | :--: |
 | syn-drawer | 🏗 | 🏗 |
 | syn-header | 🏗 | 🏗 |
+| syn-dropdown | ⌛ | ⌛ |
 | syn-nav-item | 🏗 | ⌛ |
 | syn-sidebar-navigation | 🏗 | ⌛ |
 | syn-topbar-navigation | 🏗 | ⌛ |
 
-Non-component topics considered in this milestone:
+Non-component topics considered in this milestone
 - Typography (#269)
-- Styles for bootstrapping an application ()
