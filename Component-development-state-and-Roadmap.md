@@ -59,6 +59,9 @@ gantt
 | syn-dialog | ⌛ | ⌛ |
 | syn-divider | ✅ | ✅ |
 
+Non-component topics considered in this milestone:
+- table-cell ()
+
 ## Info components
 
 | component |design<br>status |development<br>status |
@@ -80,8 +83,8 @@ Components which define the layout for web applications  and provide basic frami
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-drawer | ✅ | ✅ |
-| syn-header | 🏗 | 🏗 |
-| syn-dropdown | ⌛ | ⌛ |
+| syn-header | ✅ | 🏗 |
+| syn-dropdown | 🏗 | ⌛ |
 | syn-nav-item | 🏗 | ⌛ |
 | syn-sidebar-navigation | 🏗 | ⌛ |
 | syn-topbar-navigation | 🏗 | ⌛ |
