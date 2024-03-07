@@ -58,6 +58,7 @@ gantt
 | syn-details | ⌛ | ⌛ |
 | syn-dialog | ⌛ | ⌛ |
 | syn-divider | ✅ | ✅ |
+| syn-tab | ⌛ | ⌛ |
 
 Non-component topics considered in this milestone:
 - table-cell ()
