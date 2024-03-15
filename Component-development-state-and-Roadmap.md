@@ -53,13 +53,13 @@ gantt
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-accordion | ⌛ | ⌛ |
+| syn-accordion | 🏗 | ⌛ |
 | syn-breadcrumb | ⌛ | ⌛ |
-| syn-card | ⌛ | ⌛ |
-| syn-details | ⌛ | ⌛ |
-| syn-dialog | ⌛ | ⌛ |
+| syn-card | 🏗 | ⌛ |
+| syn-details | 🏗 | ⌛ |
+| syn-dialog | 🏗 | ⌛ |
 | syn-divider | ✅ | ✅ |
-| syn-tab | ⌛ | ⌛ |
+| syn-tab | 🏗 | ⌛ |
 
 Non-component topics considered in this milestone:
 - table-cell ()
@@ -68,13 +68,13 @@ Non-component topics considered in this milestone:
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-alert | ⌛ | ⌛ |
-| syn-badge | ⌛ | ⌛ |
+| syn-alert | 🏗 | ⌛ |
+| syn-badge | 🏗 | ⌛ |
 | syn-icon |  ✅ | ✅ |
-| syn-progress-bar | ⌛ | ⌛ |
-| syn-progress-ring | ⌛ | ⌛ |
-| syn-spinner | ⌛ | ⌛ |
-| syn-tooltip | ⌛ | ⌛ |
+| syn-progress-bar | 🏗 | ⌛ |
+| syn-progress-ring | 🏗 | ⌛ |
+| syn-spinner | 🏗 | ⌛ |
+| syn-tooltip | 🏗 | ⌛ |
 
 Non-component topics considered in this milestone:
 - Styles for bootstrapping an application ()
