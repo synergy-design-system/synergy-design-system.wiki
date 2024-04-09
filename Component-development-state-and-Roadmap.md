@@ -1,4 +1,4 @@
-Last updated: 28-03-2024
+Last updated: 09-04-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -45,7 +45,6 @@ gantt
 | -- | :--: | :--: |
 | syn-auto-suggest | ⌛ | ⌛ |
 | syn-file-chooser | ⌛ | ⌛ |
-| syn-link | ⌛ | ⌛ |
 | syn-slider | ⌛ | ⌛ |
 
 
