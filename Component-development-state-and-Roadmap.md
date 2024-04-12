@@ -67,13 +67,13 @@ Non-component topics considered in this milestone:
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-alert | 🏗 | ⌛ |
+| syn-alert | ✅ | ⌛ |
 | syn-badge | ✅ | ✅ |
 | syn-icon |  ✅ | ✅ |
-| syn-progress-bar | 🏗 | ⌛ |
-| syn-progress-ring | 🏗 | ⌛ |
-| syn-spinner | 🏗 | ⌛ |
-| syn-tooltip | 🏗 | ⌛ |
+| syn-progress-bar | ✅ | ⌛ |
+| syn-progress-ring | ✅ | ⌛ |
+| syn-spinner | ✅ | ⌛ |
+| syn-tooltip | ✅ | ⌛ |
 
 Non-component topics considered in this milestone:
 - Styles for bootstrapping an application ()
