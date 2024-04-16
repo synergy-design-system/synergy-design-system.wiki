@@ -70,7 +70,7 @@ Non-component topics considered in this milestone:
 | syn-alert | ✅ | ⌛ |
 | syn-badge | ✅ | ✅ |
 | syn-icon |  ✅ | ✅ |
-| syn-progress-bar | ✅ | ⌛ |
+| syn-progress-bar | ✅ | 🏗 |
 | syn-progress-ring | ✅ | 🏗 |
 | syn-spinner | ✅ | 🏗 |
 | syn-tooltip | ✅ | ⌛ |
