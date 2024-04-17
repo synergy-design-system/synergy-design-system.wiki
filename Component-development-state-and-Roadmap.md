@@ -67,7 +67,7 @@ Non-component topics considered in this milestone:
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-alert | ✅ | ⌛ |
+| syn-alert | ✅ | 🏗 |
 | syn-badge | ✅ | ✅ |
 | syn-icon |  ✅ | ✅ |
 | syn-progress-bar | ✅ | 🏗 |
