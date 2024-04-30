@@ -56,7 +56,7 @@ gantt
 | syn-breadcrumb | 🏗 | ⌛ |
 | syn-card | ✅ | ⌛ |
 | syn-details | 🏗 | ⌛ |
-| syn-dialog | ✅ | ⌛ |
+| syn-dialog | ✅ | 🏗 |
 | syn-divider | ✅ | ✅ |
 | syn-tab | 🏗 | ⌛ |
 
