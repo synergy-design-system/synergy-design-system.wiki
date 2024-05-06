@@ -52,7 +52,7 @@ gantt
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-accordion | 🏗 | ⌛ |
+| syn-accordion | 🏗 | 🏗 |
 | syn-breadcrumb | 🏗 | ⌛ |
 | syn-card | ✅ | 🏗 |
 | syn-details | 🏗 | 🏗 |
