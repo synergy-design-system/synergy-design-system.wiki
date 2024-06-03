@@ -1,4 +1,4 @@
-Last updated: 15-05-2024
+Last updated: 03-06-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -14,9 +14,9 @@ gantt
     section Milestone 3
         Information :2024-02-15, 75d
     section Milestone 4
-        Structure :2024-04-01, 60d
+        Structure :2024-04-01, 75d
     section Milestone 5
-        Input (prio 2) :2024-05-15, 2M
+        Input (prio 2) :2024-06-15, 2M
 ```
 
 # Component states
@@ -58,7 +58,7 @@ gantt
 | syn-details | ✅ | 🏗 |
 | syn-dialog | ✅ | ✅ |
 | syn-divider | ✅ | ✅ |
-| syn-tab | 🏗 | ⌛ |
+| syn-tab | 🏗 | 🏗 |
 
 Non-component topics considered in this milestone:
 - table-cell ()
