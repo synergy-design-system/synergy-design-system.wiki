@@ -1,4 +1,4 @@
-Last updated: 03-06-2024
+Last updated: 11-06-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
