@@ -14,7 +14,7 @@ gantt
     section Milestone 3
         Information :2024-02-15, 75d
     section Milestone 4
-        Structure :2024-04-01, 75d
+        Structure :2024-04-01, 90d
     section Milestone 5
         Input (prio 2) :2024-06-15, 2M
 ```
