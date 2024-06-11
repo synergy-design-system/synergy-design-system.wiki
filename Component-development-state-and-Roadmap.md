@@ -45,7 +45,7 @@ gantt
 | -- | :--: | :--: |
 | syn-auto-suggest | ⌛ | ⌛ |
 | syn-file-chooser | ⌛ | ⌛ |
-| syn-slider | ⌛ | ⌛ |
+| syn-range | ⌛ | ⌛ |
 
 
 ## Structural components
