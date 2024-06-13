@@ -44,7 +44,7 @@ gantt
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-auto-suggest | ⌛ | ⌛ |
-| syn-file-chooser | ⌛ | ⌛ |
+| syn-file| ⌛ | ⌛ |
 | syn-range | ⌛ | ⌛ |
 
 
