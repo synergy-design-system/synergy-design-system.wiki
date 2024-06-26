@@ -43,9 +43,9 @@ gantt
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-auto-suggest | ⌛ | ⌛ |
-| syn-file| ⌛ | ⌛ |
-| syn-range | ⌛ | ⌛ |
+| syn-autocomplete | 🏗 | ⌛ |
+| syn-file| 🏗 | ⌛ |
+| syn-range | 🏗 | 🏗 |
 
 
 ## Structural components
@@ -61,7 +61,7 @@ gantt
 | syn-tab | ✅ | ✅ |
 
 Non-component topics considered in this milestone:
-- table-cell ()
+- table-cell (✅ | 🏗)
 
 ## Info components
 
@@ -76,7 +76,7 @@ Non-component topics considered in this milestone:
 | syn-tooltip | ✅ | ✅ |
 
 Non-component topics considered in this milestone:
-- Styles for bootstrapping an application ()
+- 
 
 ## Shell components
 Components which define the layout for web applications  and provide basic framing elements
@@ -94,4 +94,4 @@ Components which define the layout for web applications  and provide basic frami
 | syn-prio-nav | ✅ | ✅ 
 
 Non-component topics considered in this milestone
-- Typography (#269)
+- Typography (✅ | ✅)
