@@ -43,8 +43,8 @@ gantt
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-autocomplete | 🏗 | ⌛ |
-| syn-file| 🏗 | ⌛ |
+| syn-autocomplete | ✅ | ⌛ |
+| syn-file| ✅ | ⌛ |
 | syn-range | 🏗 | 🏗 |
 
 
@@ -61,7 +61,8 @@ gantt
 | syn-tab | ✅ | ✅ |
 
 Non-component topics considered in this milestone:
-- table-cell (✅ | 🏗)
+- syn-table-cell (✅ | ✅)
+- syn-table (✅ | ✅)
 
 ## Info components
 
