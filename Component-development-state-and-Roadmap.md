@@ -31,8 +31,7 @@ gantt
 | syn-button | ✅ | ✅ |
 | syn-checkbox | ✅ | ✅ |
 | syn-icon-button |  ✅ | ✅ |
-| syn-input | ✅ | ✅ |
-| syn-number-input | ✅ | ✅ |
+| syn-input<br>type number | ✅ | ✅ |
 | syn-radio<br>syn-radio-group | ✅ | ✅ |
 | syn-select | ✅ | ✅ |
 | syn-switch | ✅ | ✅ |
