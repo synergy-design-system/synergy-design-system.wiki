@@ -42,8 +42,8 @@ gantt
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-autocomplete | ✅ | ⌛ |
-| syn-file| ✅ | ⌛ |
+| syn-autocomplete | ✅ | 🏗 |
+| syn-file| ✅ | 🏗 |
 | syn-range | 🏗 | 🏗 |
 
 
