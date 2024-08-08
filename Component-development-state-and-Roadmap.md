@@ -44,7 +44,7 @@ gantt
 | -- | :--: | :--: |
 | syn-autocomplete | ✅ | 🏗 |
 | syn-file| ✅ | 🏗 |
-| syn-range | 🏗 | 🏗 |
+| syn-range | ✅ | 🏗 |
 
 
 ## Structural components
