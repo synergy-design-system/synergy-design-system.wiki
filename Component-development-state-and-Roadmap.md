@@ -1,4 +1,4 @@
-Last updated: 13-08-2024
+Last updated: 20-08-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -18,6 +18,7 @@ gantt
     section Milestone 5
         Input (prio 2) :2024-06-15, 90d
 ```
+New milestones are defined until end of year.
 
 # Component states
 
