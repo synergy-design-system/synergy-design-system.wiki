@@ -44,8 +44,8 @@ New milestones are defined until end of year.
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-autocomplete | ✅ | 🏗 |
-| syn-file| ✅ | 🏗 |
-| syn-range | ✅ | ✅ |
+| syn-file| ✅ | ✅ |
+| syn-range | ✅ | 🏗 |
 
 
 ## Structural components
