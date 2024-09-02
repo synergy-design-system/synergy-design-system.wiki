@@ -8,7 +8,7 @@ gantt
     title Synergy Roadmap
     dateFormat YYYY-MM-DD
     section Milestone 1
-        Input (prio 1) :2023-12, 2M
+        Input I :2023-12, 2M
     section Milestone 2
         Application shell :2024-01-15, 90d
     section Milestone 3
@@ -16,7 +16,7 @@ gantt
     section Milestone 4
         Structure :2024-04-01, 90d
     section Milestone 5
-        Input (prio 2) :2024-06-15, 90d
+        Input II :2024-06-15, 90d
 ```
 New milestones are defined until end of year.
 
@@ -26,7 +26,7 @@ New milestones are defined until end of year.
 |--|--|--|
 |done|in progress|todo|
 
-## Input components (prio 1)
+## Input components I
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-button | ✅ | ✅ |
@@ -39,7 +39,7 @@ New milestones are defined until end of year.
 | syn-tag |  ✅ | ✅ |
 | syn-text-area |  ✅ | ✅ |
 
-## Input components (prio 2)
+## Input components II
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
