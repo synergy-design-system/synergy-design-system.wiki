@@ -47,8 +47,6 @@ New milestones are defined until end of year.
 | syn-file| ✅ | ✅ |
 | syn-range | ✅ | ✅ |
 
-Non-component topics considered in this milestone:
-- syn-link (✅ | ✅)
 
 ## Structural components
 
