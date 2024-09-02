@@ -26,7 +26,7 @@ New milestones are defined until end of year.
 |--|--|--|
 |done|in progress|todo|
 
-## Input components I
+## Input I components
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
 | syn-button | ✅ | ✅ |
@@ -39,7 +39,7 @@ New milestones are defined until end of year.
 | syn-tag |  ✅ | ✅ |
 | syn-text-area |  ✅ | ✅ |
 
-## Input components II
+## Input II components
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
