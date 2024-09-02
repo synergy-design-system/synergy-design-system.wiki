@@ -43,10 +43,12 @@ New milestones are defined until end of year.
 
 | component |design<br>status |development<br>status |
 | -- | :--: | :--: |
-| syn-autocomplete | ✅ | 🏗 |
+| syn-combobox | ✅ | 🏗 |
 | syn-file| ✅ | ✅ |
 | syn-range | ✅ | ✅ |
 
+Non-component topics considered in this milestone:
+- syn-link (✅ | ✅)
 
 ## Structural components
 
