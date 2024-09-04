@@ -1,4 +1,4 @@
-Last updated: 20-08-2024
+Last updated: 04-09-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -17,6 +17,10 @@ gantt
         Structure :2024-04-01, 90d
     section Milestone 5
         Input II :2024-06-15, 90d
+    section Milestone 6
+        Driving Phase: 2024-09-15, 110d
+    section Milestone 7
+        Growing Phase II: 2025-01-01, 6M
 ```
 New milestones are defined until end of year.
 
@@ -90,7 +94,32 @@ Components which define the layout for web applications  and provide basic frami
 | syn-dropdown | ✅ | ✅ |
 | syn-nav-item | ✅ | ✅ |
 | syn-side-nav | ✅ | ✅ |
-| syn-prio-nav | ✅ | ✅ 
+| syn-prio-nav | ✅ | ✅ |
 
 Non-component topics considered in this milestone
 - Typography (✅ | ✅)
+
+## Driving phase
+| feature | category | description | design<br>status | development<br>status |
+| -- | -- | -- | :--: | :--: |
+| syn-copy-button | component| new | ⌛️ | ⌛️ |
+| footer | template | new | ⌛️ | ⌛️ |
+| tag group | template | shows how tag groups are creates | ⌛️ | ⌛️ |
+| side-nav | template | alternative open/close behavior | ⌛️ | ⌛️ |
+| list | styles | stylings for lists | ⌛️ | ⌛️ |
+| prose | styles | stylings for text | ⌛️ | ⌛️ |
+
+## Growing phase
+| feature | category | description | design<br>status | development<br>status |
+| -- | -- | -- | :--: | :--: |
+| semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
+| tree | template | component | new | ⌛️ | ⌛️ |
+| radio-button | component | new | ⌛️ | ⌛️ |
+| skeleton | component | new | ⌛️ | ⌛️ |
+| wizard | component | new | ⌛️ | ⌛️ |
+| stepper | component | new | ⌛️ | ⌛️ |
+| color-picker | component | new | ⌛️ | ⌛️ |
+| date-picker | component | new | ⌛️ | ⌛️ |
+| header | styles | shadow for scrolled content | ⌛️ | ⌛️ |
+| navigation | styles | improve visibility | ⌛️ | ⌛️ |
+| secondary colors | styles | new color palette fitting to base colors | ⌛️ | ⌛️ |
