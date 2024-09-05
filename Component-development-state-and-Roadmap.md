@@ -113,7 +113,7 @@ Non-component topics considered in this milestone
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
 | semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
-| tree | template | component | new | ⌛️ | ⌛️ |
+| tree | component | new | ⌛️ | ⌛️ |
 | radio-button | component | new | ⌛️ | ⌛️ |
 | skeleton | component | new | ⌛️ | ⌛️ |
 | wizard | component | new | ⌛️ | ⌛️ |
