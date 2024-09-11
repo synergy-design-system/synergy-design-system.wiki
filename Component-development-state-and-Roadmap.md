@@ -1,4 +1,4 @@
-Last updated: 04-09-2024
+Last updated: 11-09-2024
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -29,6 +29,33 @@ New milestones are defined until end of year.
 |✅|🏗|⌛|
 |--|--|--|
 |done|in progress|todo|
+
+
+
+## Driving phase
+| feature | category | description | design<br>status | development<br>status |
+| -- | -- | -- | :--: | :--: |
+| syn-copy-button | component| new | ⌛️ | ⌛️ |
+| footer | template | new | ⌛️ | ⌛️ |
+| tag group | template | shows how tag groups are creates | ⌛️ | ⌛️ |
+| side-nav | template | alternative open/close behavior | ⌛️ | ⌛️ |
+| list | styles | stylings for lists | ⌛️ | ⌛️ |
+| prose | styles | stylings for text | ⌛️ | ⌛️ |
+
+## Growing phase
+| feature | category | description | design<br>status | development<br>status |
+| -- | -- | -- | :--: | :--: |
+| semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
+| tree | component | new | ⌛️ | ⌛️ |
+| radio-button | component | new | ⌛️ | ⌛️ |
+| skeleton | component | new | ⌛️ | ⌛️ |
+| wizard | component | new | ⌛️ | ⌛️ |
+| stepper | component | new | ⌛️ | ⌛️ |
+| color-picker | component | new | ⌛️ | ⌛️ |
+| date-picker | component | new | ⌛️ | ⌛️ |
+| header | styles | shadow for scrolled content | ⌛️ | ⌛️ |
+| navigation | styles | improve visibility | ⌛️ | ⌛️ |
+| secondary colors | styles | new color palette fitting to base colors | ⌛️ | ⌛️ |
 
 ## Input I components
 | component |design<br>status |development<br>status |
@@ -98,28 +125,3 @@ Components which define the layout for web applications  and provide basic frami
 
 Non-component topics considered in this milestone
 - Typography (✅ | ✅)
-
-## Driving phase
-| feature | category | description | design<br>status | development<br>status |
-| -- | -- | -- | :--: | :--: |
-| syn-copy-button | component| new | ⌛️ | ⌛️ |
-| footer | template | new | ⌛️ | ⌛️ |
-| tag group | template | shows how tag groups are creates | ⌛️ | ⌛️ |
-| side-nav | template | alternative open/close behavior | ⌛️ | ⌛️ |
-| list | styles | stylings for lists | ⌛️ | ⌛️ |
-| prose | styles | stylings for text | ⌛️ | ⌛️ |
-
-## Growing phase
-| feature | category | description | design<br>status | development<br>status |
-| -- | -- | -- | :--: | :--: |
-| semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
-| tree | component | new | ⌛️ | ⌛️ |
-| radio-button | component | new | ⌛️ | ⌛️ |
-| skeleton | component | new | ⌛️ | ⌛️ |
-| wizard | component | new | ⌛️ | ⌛️ |
-| stepper | component | new | ⌛️ | ⌛️ |
-| color-picker | component | new | ⌛️ | ⌛️ |
-| date-picker | component | new | ⌛️ | ⌛️ |
-| header | styles | shadow for scrolled content | ⌛️ | ⌛️ |
-| navigation | styles | improve visibility | ⌛️ | ⌛️ |
-| secondary colors | styles | new color palette fitting to base colors | ⌛️ | ⌛️ |
