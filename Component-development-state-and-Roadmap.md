@@ -36,9 +36,13 @@ New milestones are defined until end of year.
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
-| footer | template | new | ⌛️ | ⌛️ |
-| tag group | template | shows how tag groups are creates | ⌛️ | ⌛️ |
-| side-nav | template | alternative open/close behavior | ⌛️ | ⌛️ |
+| syn-validate | component| new | 🏗 | 🏗 |
+| footer | template | new | ✅ | ⌛️ |
+| tag group | template | size examples and usage with filter | 🏗 | ⌛️ |
+| side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
+| breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
+| file | template | usage in forms with feedback and status  | 🏗 | ⌛️ |
+| link group | template | usage of multiple links  | 🏗 | ⌛️ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
 
@@ -48,14 +52,17 @@ New milestones are defined until end of year.
 | semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
 | tree | component | new | ⌛️ | ⌛️ |
 | radio-button | component | new | ⌛️ | ⌛️ |
+| button-group | component | new | ⌛️ | ⌛️ |
 | skeleton | component | new | ⌛️ | ⌛️ |
-| wizard | component | new | ⌛️ | ⌛️ |
-| stepper | component | new | ⌛️ | ⌛️ |
+| wizard / progress stepper | component | new | ⌛️ | ⌛️ |
 | color-picker | component | new | ⌛️ | ⌛️ |
 | date-picker | component | new | ⌛️ | ⌛️ |
 | header | styles | shadow for scrolled content | ⌛️ | ⌛️ |
 | navigation | styles | improve visibility | ⌛️ | ⌛️ |
 | secondary colors | styles | new color palette fitting to base colors | ⌛️ | ⌛️ |
+| dark mode | styles | improvements | ⌛️ | ⌛️ |
+| namur NE 107 | styles | color and icons | ⌛️ | ⌛️ |
+| animation | styles | improvements | ⌛️ | ⌛️ |
 
 ## Input I components
 | component |design<br>status |development<br>status |
