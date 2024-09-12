@@ -116,8 +116,6 @@ Non-component topics considered in this milestone:
 | syn-spinner | ✅ | ✅ |
 | syn-tooltip | ✅ | ✅ |
 
-Non-component topics considered in this milestone:
-- 
 
 ## Shell components
 Components which define the layout for web applications  and provide basic framing elements
