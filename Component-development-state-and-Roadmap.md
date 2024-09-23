@@ -38,11 +38,11 @@ New milestones are defined until end of year.
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
 | syn-validate | component| new | 🏗 | 🏗 |
 | footer | template | new | ✅ | ⌛️ |
-| tag group | template | size examples and usage with filter | 🏗 | ⌛️ |
+| tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
-| file | template | usage in forms with feedback and status  | 🏗 | ⌛️ |
-| link group | template | usage of multiple links  | 🏗 | ⌛️ |
+| file | template | usage in forms with feedback and status  | ✅ | ⌛️ |
+| link group | template | usage of multiple links  | ✅ | ⌛️ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
 
