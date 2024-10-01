@@ -57,6 +57,7 @@ New milestones are defined until end of year.
 | wizard / progress stepper | component | new | ⌛️ | ⌛️ |
 | color-picker | component | new | ⌛️ | ⌛️ |
 | date-picker | component | new | ⌛️ | ⌛️ |
+| pagination | component | new | ⌛️ | ⌛️ |
 | header | styles | shadow for scrolled content | ⌛️ | ⌛️ |
 | navigation | styles | improve visibility | ⌛️ | ⌛️ |
 | secondary colors | styles | new color palette fitting to base colors | ⌛️ | ⌛️ |
