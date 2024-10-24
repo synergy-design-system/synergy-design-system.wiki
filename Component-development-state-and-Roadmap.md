@@ -38,7 +38,7 @@ During "driving phase" the focus is on bug-fixing and improvements. The next fea
 | -- | -- | -- | :--: | :--: |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
 | syn-validate | component| new | 🏗 | 🏗 |
-| footer | template | new | ✅ | ⌛️ |
+| footer | template | new | ✅ | ✅ |
 | tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
