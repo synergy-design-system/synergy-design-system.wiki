@@ -18,9 +18,9 @@ gantt
     section Milestone 5
         Input II : done, 2024-06-15, 90d
     section Milestone 6
-        Driving Phase: active, 2024-09-15, 110d
+        Driving Phase: active, 2024-09-15, 140d
     section Milestone 7
-        Growing Phase II (start date unclear): crit, 2025-01-01, 6M
+        Growing Phase II (start date unclear): crit, 2025-02-01, 6M
 ```
 
 During "driving phase" the focus is on bug-fixing and improvements. The next feature driven milestone "growing phase II" is expected to start next year. The concrete date is still to be defined.
