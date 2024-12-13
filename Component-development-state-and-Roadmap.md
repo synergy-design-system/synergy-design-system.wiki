@@ -20,10 +20,11 @@ gantt
     section M6
         Driving Phase: active, 2024-09-15, 2025-03-31
     section M7
-        Growing Phase II (start date unclear): crit, 2025-04-01, 6M
+        Growing Phase (start date unclear): crit, 2025-04-01, 6M
 ```
+During the **Driving Phase**, the focus is on integrating **Synergy** into SICK projects and products. This involves supporting stakeholders in implementing Synergy into their products, addressing bug fixes, and making minor improvements.
 
-During "driving phase" the focus is on bug-fixing and improvements. The next feature driven milestone "growing phase II" is expected to start mid 2025. The concrete date is still to be defined.
+The next feature-driven milestone, **Growing Phase**, is anticipated to begin in mid-2025, with the exact start date yet to be determined.
 
 # Component states
 
