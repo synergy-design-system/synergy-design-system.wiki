@@ -7,23 +7,23 @@ Suggests how we prioritize components on our roadmap. As npm releases appear dir
 gantt
     title Synergy Roadmap
     dateFormat YYYY-MM-DD
-    section Milestone 1
+    section M1
         Input I : done, 2023-12, 2M
-    section Milestone 2
+    section M2
         Application shell : done, 2024-01-15, 90d
-    section Milestone 3
+    section M3
         Information : done, 2024-02-15, 75d
-    section Milestone 4
+    section M4
         Structure : done, 2024-04-01, 90d
-    section Milestone 5
+    section M5
         Input II : done, 2024-06-15, 90d
-    section Milestone 6
-        Driving Phase: active, 2024-09-15, 140d
-    section Milestone 7
-        Growing Phase II (start date unclear): crit, 2025-02-01, 6M
+    section M6
+        Driving Phase: active, 2024-09-15, 2025-03-31
+    section M7
+        Growing Phase II (start date unclear): crit, 2025-04-01, 6M
 ```
 
-During "driving phase" the focus is on bug-fixing and improvements. The next feature driven milestone "growing phase II" is expected to start next year. The concrete date is still to be defined.
+During "driving phase" the focus is on bug-fixing and improvements. The next feature driven milestone "growing phase II" is expected to start mid 2025. The concrete date is still to be defined.
 
 # Component states
 
@@ -37,15 +37,16 @@ During "driving phase" the focus is on bug-fixing and improvements. The next fea
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
-| syn-validate | component| new | 🏗 | 🏗 |
+| syn-validate | component| new | ✅ | ✅ |
 | footer | template | new | ✅ | ✅ |
 | tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
 | file | template | usage in forms with feedback and status  | ✅ | ⌛️ |
-| link group | template | usage of multiple links  | ✅ | ⌛️ |
+| link list | component/styles | usage of multiple links  | ✅ | ✅ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
+| header | component | compact header | ⌛️ | ⌛️ |
 
 ## Growing phase
 | feature | category | description | design<br>status | development<br>status |
