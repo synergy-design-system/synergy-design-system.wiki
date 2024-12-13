@@ -37,17 +37,17 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 ## Driving phase
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
-| syn-copy-button | component| new | ⌛️ | ⌛️ |
 | syn-validate | component| new | ✅ | ✅ |
 | footer | template | new | ✅ | ✅ |
 | tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
+| header | component | compact header | ⌛️ | ⌛️ |
 | file | template | usage in forms with feedback and status  | ✅ | ⌛️ |
 | link list | component/styles | usage of multiple links  | ✅ | ✅ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
-| header | component | compact header | ⌛️ | ⌛️ |
+| syn-copy-button | component| new | ⌛️ | ⌛️ |
 
 ## Growing phase
 | feature | category | description | design<br>status | development<br>status |
