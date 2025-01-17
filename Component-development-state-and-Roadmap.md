@@ -41,7 +41,7 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 | footer | template | new | ✅ | ✅ |
 | tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
-| breadcrumb | template | usage in desktop/mobile  | ✅ | ⌛️ |
+| breadcrumb | template | usage in desktop/mobile  | ✅ | ✅ |
 | header | component | compact header | ⌛️ | ⌛️ |
 | file | template | usage in forms with feedback and status  | ✅ | ⌛️ |
 | link list | component/styles | usage of multiple links  | ✅ | ✅ |
