@@ -18,9 +18,11 @@ gantt
     section M5
         Input II : done, 2024-06-15, 90d
     section M6
-        Driving Phase: active, 2024-09-15, 2025-03-31
+        Driving Phase: active, 2024-09-15, 2025-05-31
     section M7
-        Growing Phase (start date unclear): crit, 2025-04-01, 6M
+        Growing Phase 1: 2025-06-01, 6M
+    section M8
+        Growing Phase 2: 2026-01-01, 6M
 ```
 During the **Driving Phase**, the focus is on integrating **Synergy** into SICK projects and products. This involves supporting stakeholders in implementing Synergy into their products, addressing bug fixes, and making minor improvements.
 
@@ -42,14 +44,14 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 | tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | template | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ✅ |
-| header | component | compact header | ⌛️ | ⌛️ |
-| file | template | usage in forms with feedback and status  | ✅ | ⌛️ |
+| header | component | compact header | ✅ | ✅ |
+| file | template | usage in forms with feedback and status  | ✅ | ✅ |
 | link list | component/styles | usage of multiple links  | ✅ | ✅ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
 
-## Growing phase
+## Growing phase 2
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
 | semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
