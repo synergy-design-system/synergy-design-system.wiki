@@ -47,13 +47,13 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 | header | component | compact header | ✅ | ✅ |
 | file | template | usage in forms with feedback and status  | ✅ | ✅ |
 | link list | component/styles | usage of multiple links  | ✅ | ✅ |
-| list | styles | stylings for lists | ⌛️ | ⌛️ |
-| prose | styles | stylings for text | ⌛️ | ⌛️ |
-| syn-copy-button | component| new | ⌛️ | ⌛️ |
 
 ## Growing phase 2
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
+| list | styles | stylings for lists | ⌛️ | ⌛️ |
+| prose | styles | stylings for text | ⌛️ | ⌛️ |
+| syn-copy-button | component| new | ⌛️ | ⌛️ |
 | semantic tokens | styles| enables better branding possibilities | ⌛️ | ⌛️ |
 | tree | component | new | ⌛️ | ⌛️ |
 | radio-button | component | new | ⌛️ | ⌛️ |
