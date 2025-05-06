@@ -41,7 +41,6 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 | -- | -- | -- | :--: | :--: |
 | syn-validate | component| new | ✅ | ✅ |
 | footer | template | new | ✅ | ✅ |
-| tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | side-nav | component | fixed width navigation for rail with manual open/close behavior | 🏗 | ⌛️ |
 | breadcrumb | template | usage in desktop/mobile  | ✅ | ✅ |
 | header | component | compact header | ✅ | ✅ |
@@ -51,6 +50,7 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 ## Growing phase 2
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
+| tag group | template | size examples and usage with filter | ✅ | ⌛️ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
