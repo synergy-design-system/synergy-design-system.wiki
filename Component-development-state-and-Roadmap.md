@@ -20,7 +20,7 @@ gantt
     section M6
         Driving Phase: active, 2024-09-15, 2025-05-31
     section M7
-        Growing Phase 1: 2025-06-01, 7M
+        CD Update: 2025-06-01, 7M
     section M8
         Growing Phase 2: 2026-01-01, 6M
 ```
