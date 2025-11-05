@@ -50,7 +50,7 @@ The next feature-driven milestone, **Growing Phase**, is anticipated to begin in
 ## Growing phase 2
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
-| tag group | template | size examples and usage with filter | ✅ | ⌛️ |
+| tag group | template | size examples and usage with filter | ⌛️ | ⌛️ |
 | list | styles | stylings for lists | ⌛️ | ⌛️ |
 | prose | styles | stylings for text | ⌛️ | ⌛️ |
 | syn-copy-button | component| new | ⌛️ | ⌛️ |
