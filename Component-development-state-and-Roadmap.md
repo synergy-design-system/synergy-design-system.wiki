@@ -1,4 +1,4 @@
-Last updated: 09-01-2026
+Last updated: 23-04-2026
 
 # Roadmap
 Suggests how we prioritize components on our roadmap. As npm releases appear directly after each component is completed, they are published during the development times.
@@ -15,14 +15,14 @@ The roadmap is currently under development.
 ## Next steps
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
-| tag group | template | size examples and usage with filter | ✅ | ⌛️ |
+| tag group | template | size examples and usage with filter | ✅ | ✅ |
 | copy-button | component| new | ⌛️ | ⌛️ |
 | tree | component | new | ⌛️ | ⌛️ |
-| radio-button | component | new | ✅ | ⌛️ |
-| button-group | component | new | ✅ | 🏗 |
+| radio-button | component | new | 🏗 | 🏗 |
+| button-group | component | new | ✅ | ✅ |
 | skeleton | component | new | ⌛️ | ⌛️ |
 | wizard / progress stepper | component | new | ⌛️ | ⌛️ |
 | color-picker | component | new | ⌛️ | ⌛️ |
 | date-picker | component | new | ⌛️ | ⌛️ |
-| pagination | component | new | 🏗 | ⌛️ |
+| pagination | component | new | ✅ | ✅ |
 | prose | styles | stylings for text and lists | ⌛️ | ⌛️ |
