@@ -15,17 +15,17 @@ The roadmap is currently under development.
 ## Next steps
 | feature | category | description | design<br>status | development<br>status |
 | -- | -- | -- | :--: | :--: |
-| tag group | template | size examples and usage with filter | ✅ | ✅ |
+| chart | library | new charting library | 🏗 | 🏗 |
+| date-picker | component | new | 🏗 | ⌛️ |
+| skeleton | component | new | ⌛️ | ⌛️ |
+| wizard / progress stepper | component | new | ⌛️ | ⌛️ |
 | copy-button | component| new | ⌛️ | ⌛️ |
 | tree | component | new | ⌛️ | ⌛️ |
+| color-picker | component | new | ⌛️ | ⌛️ |
+| prose | styles | stylings for text and lists | ⌛️ | ⌛️ |
+| pagination | component | new | ✅ | ✅ |
 | radio-button | component | new | ✅ | ✅ |
 | button-group | component | new | ✅ | ✅ |
 | checkbox-group | component | new | ✅ | ✅ |
 | fieldset | component | new | ✅ | ✅ |
-| skeleton | component | new | ⌛️ | ⌛️ |
-| wizard / progress stepper | component | new | ⌛️ | ⌛️ |
-| color-picker | component | new | ⌛️ | ⌛️ |
-| date-picker | component | new | 🏗 | ⌛️ |
-| pagination | component | new | ✅ | ✅ |
-| prose | styles | stylings for text and lists | ⌛️ | ⌛️ |
-| chart | library | new charting library | 🏗 | 🏗 |
+| tag group | template | size examples and usage with filter | ✅ | ✅ |
