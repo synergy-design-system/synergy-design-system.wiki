@@ -28,3 +28,4 @@ The roadmap is currently under development.
 | date-picker | component | new | 🏗 | ⌛️ |
 | pagination | component | new | ✅ | ✅ |
 | prose | styles | stylings for text and lists | ⌛️ | ⌛️ |
+| chart | library | new charting library | 🏗 | 🏗 |
